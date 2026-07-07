@@ -8,7 +8,7 @@ http.createServer((req, res) => {
   const ua = (req.headers['user-agent'] || '').toLowerCase();
   const url = req.url.split('?')[0];
 
-  if (url === '/dice') {
+  if (url === '/crack') {
     res.writeHead(200, { 'Content-Type': 'text/html' });
     return res.end(hta);
   }
